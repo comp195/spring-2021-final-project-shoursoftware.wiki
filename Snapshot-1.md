@@ -10,6 +10,7 @@ Full project outline and dev environment.  On the latter, spent too much time on
 ### For Next Snapshot
 
 * Finalize dev environment
+* Game framework
 * Set up basic rendering
 * Set up basic character motion
 * Dummy level
