@@ -5,11 +5,12 @@
 
 ### Behind Schedule
 
-Full project outline and dev environment.  On the latter, spent too much time on research and not enough time actually setting things up.  
+Full project outline (Gantt chart, etc.) and dev environment.  On the latter, spent too much time on research and not enough time actually setting things up.  
 
 ### For Next Snapshot
 
 * Finalize dev environment
+* Finalize overall project outline
 * Game framework
 * Set up basic rendering
 * Set up basic character motion
