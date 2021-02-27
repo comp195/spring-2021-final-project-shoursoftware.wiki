@@ -1,4 +1,4 @@
-### Completed:
+### Completed
 
 * Basic project outline
 * Getting familiar, at least at a base level, with Unity
