@@ -15,6 +15,8 @@ Level completion isn't implemented but is in-progress and shouldn't be a huge bl
 
 * More levels
 * Transitioning between levels
+* Moving objects
+* Dark levels
 * Level select UI
 
 ### Blockers / Concerns
