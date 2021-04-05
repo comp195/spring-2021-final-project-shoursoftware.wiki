@@ -14,6 +14,7 @@ Level completion isn't implemented but is in-progress and shouldn't be a huge bl
 ### For Next Snapshot
 
 * More levels
+* Transitioning between levels
 * Level select UI
 
 ### Blockers / Concerns
